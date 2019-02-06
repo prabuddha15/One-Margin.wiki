@@ -91,7 +91,7 @@ public class AvroExampleWithoutCodeGeneration {
 			`dataFileWriter.append(AvroRec);`
 		`}  // end of for loop`
 
-		`in.close();`
+		in.close();
 		`dataFileWriter.close();`
 
 	`} // end of serialize method`
@@ -187,9 +187,9 @@ Note: We need to use either Avro command line tools or Maven Avro plugin to gene
 	`}`
 
 	`public static void main(String[] args) throws JsonParseException, JsonProcessingException, IOException {`
-		`AvroExampleWithoutCodeGeneration AvroEx = new AvroExampleWithoutCodeGeneration();`
-		`AvroEx.serialize();`
-		`AvroEx.deserialize();`
+		AvroExampleWithoutCodeGeneration AvroEx = new AvroExampleWithoutCodeGeneration();
+		AvroEx.serialize();
+		AvroEx.deserialize();
 	`}`
 
 `}`
